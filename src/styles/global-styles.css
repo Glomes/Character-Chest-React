@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&display=swap');
+.font-serif { font-family: 'EB Garamond', serif; }
+.font-sans { font-family: 'Inter', sans-serif; }
+
+:root {
+  font-family: system-ui,serif, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-optical-sizing: auto;
+  font-synthesis: none;
+  font-variation-settings: 'wdth' 100;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  vertical-align: baseline;
+}
+
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+html {
+  font-size: calc(0.520833vw);
+  scroll-behavior: smooth;
+  overflow: overlay;
+}
+
+h1, h2,h3 {
+  font-family: 'Cormorant Garamond', serif;
+}
+[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 990px) {
+  html {
+    font-size: 62.5%;
+  }
+
+  .greaterThan {
+    display: none;
+  }
+
+  .lessThan {
+    display: inherit;
+  }
+}
